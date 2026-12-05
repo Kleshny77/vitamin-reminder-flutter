@@ -117,3 +117,7 @@ Use Xcode for signing and uploading builds.
 - [Flutter documentation](https://docs.flutter.dev/)
 - [Lab: build your first app](https://docs.flutter.dev/get-started/codelab)
 - [Cookbook](https://docs.flutter.dev/cookbook)
+
+## Firebase data access
+
+Apply the [Firestore rules](firestore.rules) to your own Firebase project. The vitamin catalog is read-only and reminders are restricted to their owners. In Google Cloud, check that client keys are restricted to Firebase services, and verify the active rules version in Firebase Console after deployment.

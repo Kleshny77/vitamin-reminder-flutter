@@ -117,3 +117,7 @@ flutter build macos
 - [Документация Flutter](https://docs.flutter.dev/)
 - [Lab: первое приложение](https://docs.flutter.dev/get-started/codelab)
 - [Cookbook](https://docs.flutter.dev/cookbook)
+
+## Доступ к данным Firebase
+
+Применяйте [правила Firestore](firestore.rules) к своему Firebase-проекту. Каталог витаминов открыт только на чтение, напоминания доступны владельцу. В Google Cloud проверьте, что клиентские ключи ограничены сервисами Firebase, а в Firebase Console сверяйте активную версию правил после развёртывания.
