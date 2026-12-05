@@ -1,6 +1,6 @@
 # Трекер витаминов
 
-Мобильное приложение — персональный помощник по приёму витаминов: умные напоминания, расписание, рекомендации «с едой / натощак» и каталог популярных добавок. Платформы: **iOS**, **Android**, **macOS**.
+Flutter-приложение для организации приёма витаминов. Можно выбрать добавку из каталога, задать расписание, получать напоминания и отмечать выполненные приёмы. В проекте есть сборки для iOS, Android и macOS.
 
 Подробное описание продукта, проблем и ценностей — в [docs/PROJECT.md](docs/PROJECT.md).
 
@@ -23,8 +23,8 @@ flutter doctor
 ### 2. Клонирование и зависимости
 
 ```bash
-git clone https://github.com/Kleshny77/flutter_project.git
-cd flutter_project
+git clone https://github.com/Kleshny77/vitamin-reminder-flutter.git
+cd vitamin-reminder-flutter
 flutter pub get
 ```
 
